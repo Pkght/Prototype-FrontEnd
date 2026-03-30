@@ -107,39 +107,6 @@ export default function SignupPage() {
                                 </div>
                             </form>
                         </div>
-
-                        {/* <div className="mt-10">
-                            <div className="relative">
-                                <div className="absolute inset-0 flex items-center" aria-hidden="true">
-                                    <div className="w-full border-t border-rose-300/10" />
-                                </div>
-                                <div className="relative flex justify-center text-sm font-medium leading-6">
-                                    <span className="bg-rose-950 px-6 text-rose-300">Or continue with</span>
-                                </div>
-                            </div>
-
-                            <div className="mt-6 grid grid-cols-2 gap-4">
-                                <button
-                                    type="button"
-                                    className="flex w-full items-center justify-center gap-3 rounded-xl bg-white/5 px-3 py-2.5 text-sm font-semibold text-white ring-1 ring-inset ring-rose-300/20 hover:bg-white/10 focus-visible:ring-transparent transition-all"
-                                >
-                                    <svg className="h-5 w-5 fill-current text-white" viewBox="0 0 24 24">
-                                        <path d="M20.283 10.356h-8.327v3.451h4.792c-.446 2.193-2.313 3.453-4.792 3.453a5.27 5.27 0 0 1-5.279-5.28 5.27 5.27 0 0 1 5.279-5.279c1.259 0 2.397.447 3.29 1.178l2.6-2.599c-1.584-1.381-3.615-2.233-5.89-2.233a8.908 8.908 0 0 0-8.934 8.934 8.907 8.907 0 0 0 8.934 8.934c4.467 0 8.529-3.249 8.529-8.934 0-.528-.081-1.097-.202-1.625z" />
-                                    </svg>
-                                    Google
-                                </button>
-
-                                <button
-                                    type="button"
-                                    className="flex w-full items-center justify-center gap-3 rounded-xl bg-white/5 px-3 py-2.5 text-sm font-semibold text-white ring-1 ring-inset ring-rose-300/20 hover:bg-white/10 focus-visible:ring-transparent transition-all"
-                                >
-                                    <svg className="h-5 w-5 fill-current text-white" viewBox="0 0 24 24">
-                                        <path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.114 2.504.336 1.909-1.294 2.747-1.025 2.747-1.025.546 1.379.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48A10.001 10.001 0 0 0 22 12c0-5.523-4.477-10-10-10z" />
-                                    </svg>
-                                    GitHub
-                                </button>
-                            </div>
-                        </div> */}
                     </div>
                 </div>
             </div>
@@ -157,12 +124,6 @@ export default function SignupPage() {
                         <p className="text-rose-200 text-lg leading-relaxed">
                             A Longitudinal Data Collection System for Researchers. Reaschers are able to easily design a quetionaire/form and schedule it to be sent to participants through tockenized email link for submission..
                         </p>
-
-                        {/* <div className="flex gap-4">
-                            <div className="h-12 w-12 rounded-full bg-rose-600/20 border border-rose-500/30 flex items-center justify-center text-rose-300 font-bold">1</div>
-                            <div className="h-12 w-12 rounded-full bg-rose-600/20 border border-rose-500/30 flex items-center justify-center text-rose-300 font-bold">2</div>
-                            <div className="h-12 w-12 rounded-full bg-rose-600/20 border border-rose-500/30 flex items-center justify-center text-rose-300 font-bold">3</div>
-                        </div> */}
                     </div>
                 </div>
             </div>
